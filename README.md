@@ -2,6 +2,10 @@
 
 # Laravel Go Adobe Analytics
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-adobe-analytics?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-adobe-analytics/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-adobe-analytics/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-adobe-analytics?style=flat-square)](LICENSE.md)
+
 Adobe Analytics 2.0 API client for [Laravel for Go](https://go.laravel.com): report suites, dimensions, metrics, segments and reports.
 
 It authenticates with OAuth server-to-server credentials (client credentials against Adobe IMS) and keeps the token in the application cache until shortly before it expires, or uses a fixed access token.
